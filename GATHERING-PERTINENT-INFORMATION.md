@@ -1,3 +1,24 @@
+# Gardening Bot
+
+## Need statement
+Gardening bot can be more useful for household activities and for industrial use. Design a gardening bot that automates the mundane tasks such as watering the plants, cutting the grass so that manual effort can be reduced. It is mechanic prototype.
+
+
+## Introduction
+* A gardening bot is a machine to execute one or more tasks automatically with the speed and precision. There are as many different types of bots as there are tasks for them to perform.
+* Our long term goal is to develop an autonomous green house consisting of autonomous robots and pots and plants enhanced with computation, sensing, and communication.
+* The network of bots, pots, and plants transforms energy, water and nutrients into produce and flowers. In this type of precision system water and nutrients will be delivered locally on demand and fruits will be harvested when they are ripe.
+* Plants will drive the robots' activities in the garden using sensors to monitor their local environment conditions, and maintain a local database storing plants location and maturity that is obtained in interaction with the robots.
+* Building a gardening bot is different from any other project by using micro controllers. Bot can move respond to he environment and exhibit behaviors that mimic living creatures( in the sense, The work gardening bot does reduces the human effort). It is the machine that automatically performs the functions when it is programmed.
+
+
+## Importance of Gardening bot:-
+* From an economical perspective, cultivation of specialty crops( such as fruits and vegetables) requires a huge amount of manual labor when compared with broad land crops. This need led to use of gardening bot.
+* From a social perspective, robotic precision agriculture might allow for the economical maintenance of gardens in cities and buildings, which might positively contribute to the building's and city's climatic and positively even the autonomy of inhabitants. 
+* Gardening bot is simpler than humans, with fewer degrees of freedom and more well defined kinematics.
+
+
+
 ## Components:-
 
 |SI no.|Components/Parts|Mechanism And Principle Identified|Images|
