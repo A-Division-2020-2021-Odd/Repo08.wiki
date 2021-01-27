@@ -1,3 +1,18 @@
+## Components:-
+
+|SI no.|Components/Parts|Mechanism And Principle Identified|Images|
+|------|-----------------|----------------------------------|-----|
+|1|Ardunio Mega|Arduino is an open source micro controller which can be programmed Arduino Uno is an ATmega 328p Microcontroller based prototyping board.it processes the input data and give output commands.|![](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)|
+|2|Dc motor|Electrical machine which converts electrical energy in to mechanical chassis.For the Multidirectional Movement of the Petbot, So as to give the User a Pet pulls guiding experience.|![](https://www.electronicscomp.com/image/cache/catalog/dc-geared-motor-center-shaft-white-gearbox-800x800.jpg)|
+|3|Servo Motor|A servo motor is a actuator that allow for precise control of angular or linear position, velocity and acceleration.Servo Motor can rotate the HCSR Module by 90 degrees in each direction|![](https://circuitdigest.com/sites/default/files/field/image/Servo-Motor.jpg)|
+|4|IR sensors|In walking robots the infrared sensors are used to sense the obstacles coming in between the path of robot. They are used to control and enable the appropriate behavior and function effectively. An IR sensor is the device which emits in order to sense some aspects of surrounding which detects IR radiation falling on it.|![](https://images-na.ssl-images-amazon.com/images/I/41qR9Tsh2JL.jpg)|
+|5|Diodes|The IR transmitter and photo diode are used as a photo sensor pair which can be used for detecting the specified path for the movement of line follower robot while walking.|![](https://vsa.edu.in/wp-content/uploads/2020/02/diodes2.jpg)|
+|6|Jumper Wires|Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.|![](https://cdn11.bigcommerce.com/s-3fd3md1ghs/images/stencil/1280x1280/products/25012/10437/1-Pin-Jumper-Wire-Male-Female---Pack-of-10__31186.1571492168.jpg?c=2)|
+|7|Screwdriver|The user pushes the handle toward the workpiece, causing a pawl in a spiral groove to rotate the shank and the removable bit|![](https://5.imimg.com/data5/TN/DF/XB/SELLER-2701878/flat-screw-drivers-500x500.jpg)|
+
+
+
+
 ## Source of information
 The information regarding the source is collected by the following source:
 * Internet
