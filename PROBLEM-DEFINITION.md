@@ -33,19 +33,17 @@ Gardening bot can be more useful for household activities and for industrial use
 |-----|-------------------|----------|----------------|
 |1.|Cost of gardening bot should not exceed RS5000|8.2,8.1|Common|
 |2.|it can hold 3L of water|8.2|Contradictory|
-|3.|It doesn't work on uneven surfaces|8.2|Unique|
-|4.|Doesnt applicable to vertical gardening |8.2|Unique|
+|3.|Works best on even surfaces|8.2|Unique|
+|4.|Applicable to horizontal(on ground ) gardening |8.2|Unique|
 |5.|Machine Charge lasts for only 2-3 hours|8.1,8.2|Common|
 |6.|Weight of the bot should be within 5-6 kgs including weight of water|8.2|Unique|
-|7.|It can hold only 5L of water|8.1|Contradictory|
 
 # 7.Consolidation of objectives
 
 |Sl.No|List of objectives|User group|Objective type|
 |-----|------------------|----------|--------------|
-|1.|Automatic bot|8.2|Unique|
-|2.|Water proof bot|8.2|Unique|
-|3.|Rechargable bot |8.1|Common|
+|1.|Water proof bot|8.2|Unique|
+|2.|Rechargable bot |8.1|Common|
 
 # 8.Consolidation of functions
 
