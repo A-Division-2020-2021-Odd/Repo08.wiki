@@ -14,7 +14,7 @@ Gardening bot can be more useful for household activities and for industrial use
 |---------------------------------------|------|---|----|---|
 |1.What may be the cost of Gardening bot?|Rs4000-5000| |*| |
 |2.How many pots do you wish to water plants simultaneously|One at a time| | |*|
-|3.How bot cut the grass?|Bot can cut grass of length above 4 cm| | |*|
+|3.How bot cut the grass?|Bot can cut grass of length above 4-6 cm| | |*|
 
 
 ## 5.List of questions and answers for User 2
