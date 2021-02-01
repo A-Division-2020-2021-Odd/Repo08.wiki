@@ -14,17 +14,16 @@ Gardening bot can be more useful for household activities and for industrial use
 |---------------------------------------|------|---|----|---|
 |1.What may be the cost of Gardening bot?|Rs4000-5000| |*| |
 |2.How many pots do you wish to water plants simultaneously|One at a time| | |*|
-|3.How long does the machine work?|2-3hours| |*| |
-|4.How bot cut the grass?|Bot can cut grass of length above 4 cm| | |*|
+|3.How bot cut the grass?|Bot can cut grass of length above 4 cm| | |*|
 
 
 ## 5.List of questions and answers for User 2
 |Frame the question and ask your partner|Answer|Obj|cons|fun|
 |---------------------------------------|------|---|----|---|
-|5.What are the functions you expect from the machine|Watering, Grass cutting, Stem pruning| | |*|
-|6.How much time you required to complete the project?|3 months| |*| |
-|7.Should it be rechargable?|rechargable and cordless use|*| | |
-|8.Should the machine be controlled by any mobile app|not required|*| | |
+|4.What are the functions you expect from the machine|Watering, Grass cutting, Stem pruning| | |*|
+|5.How much time you required to complete the project?|3 months| |*| |
+|6.Should it be rechargable?|rechargable and cordless use|*| | |
+|7.Should the machine be controlled by any mobile app|not required|*| | |
 
 
 # 6.Consolidation of constraints
@@ -56,6 +55,6 @@ Gardening bot can be more useful for household activities and for industrial use
 # 9.Problem Definition
 Design an gardening bot for maintenance for a gardener which is waterproof ,can be charged and even controlled through a remote.
 
-  The budget of the machine  is around Rs5000. The bot has the capacity to store 3L of water .The bot is designed to work on even surfaces. The weight of the machine shouldn't exceed more than 5-6 kgs including weight of water. The bot has the ability to cut the grass of length above 4cms. Machine can prune overgrown shrubs and cut them back to within 4-6 inches above the ground.
+  The budget of the machine  is around Rs5000. The bot has the capacity to store 3L of water .The bot is designed to work on even surfaces. The machine can continuously work for 2-3 hrs. The weight of the machine shouldn't exceed more than 5-6 kgs including weight of water. The bot has the ability to cut the grass of length above 4cms. Machine can prune overgrown shrubs and cut them back to within 4-6 inches above the ground.
 
   The machine should water the plants, cut the grass and it is also cable of stem pruning, to prune overgrown shrubs.
