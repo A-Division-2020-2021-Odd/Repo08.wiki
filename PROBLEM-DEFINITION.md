@@ -56,6 +56,6 @@ Gardening bot can be more useful for household activities and for industrial use
 # 9.Problem Definition
 Design an gardening bot for maintenance for a gardener which is waterproof ,can be charged and even controlled through a remote.
 
-  The budget of the machine  is around Rs5000. The bot has the capacity to store 3L of water .The bot is designed to work on even surfaces. The machine can continuously work for 2-3 hrs. The weight of the machine shouldn't exceed more than 5-6 kgs including weight of water. The bot has the ability to cut the grass of length above 4cms. Machine can prune overgrown shrubs and cut them back to within 4-6 inches above the ground.
+  The budget of the machine  is around Rs5000. The bot has the capacity to store 3L of water .The bot is designed to work on even surfaces. The weight of the machine shouldn't exceed more than 5-6 kgs including weight of water. The bot has the ability to cut the grass of length above 4cms. Machine can prune overgrown shrubs and cut them back to within 4-6 inches above the ground.
 
   The machine should water the plants, cut the grass and it is also cable of stem pruning, to prune overgrown shrubs.
