@@ -34,8 +34,7 @@ Gardening bot can be more useful for household activities and for industrial use
 |2.|it can hold 3L of water|8.2|Contradictory|
 |3.|Works best on even surfaces|8.2|Unique|
 |4.|Applicable to horizontal(on ground ) gardening |8.2|Unique|
-|5.|Machine Charge lasts for only 2-3 hours|8.1,8.2|Common|
-|6.|Weight of the bot should be within 5-6 kgs including weight of water|8.2|Unique|
+|5.|Weight of the bot should be within 5-6 kgs including weight of water|8.2|Unique|
 
 # 7.Consolidation of objectives
 
