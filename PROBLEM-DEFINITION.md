@@ -54,7 +54,7 @@ Gardening bot can be more useful for household activities and for industrial use
 |3.|Stem pruning|8.2|Unique|
 
 # 9.Problem Definition
-Design an automatic gardening bot for maintenance for a gardener which is waterproof ,can be charged and even controlled through a remote.
+Design an gardening bot for maintenance for a gardener which is waterproof ,can be charged and even controlled through a remote.
 
   The budget of the is around Rs5000. The bot has the capacity to store 3L of water .The bot is designed to work on even surfaces. the machine can continuously work for 2-3 hrs. The weight of the machine shouldn't exceed more than 5-6 kgs including weight of water. the bot has the ability to cut the grass of length above 4cms. machine can prune overgrown shrubs and cut them back to within 4-6 inches above the ground.
 
