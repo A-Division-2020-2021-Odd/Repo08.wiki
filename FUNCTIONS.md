@@ -25,6 +25,7 @@
 ## CONCEPT-1
 ![concept-1](https://user-images.githubusercontent.com/76861962/106405267-a6e8ac80-645b-11eb-8a22-8a4afa3c8ded.jpeg)
 ## CONCEPT-2
+![concept 2](https://user-images.githubusercontent.com/76789793/106415209-8b3dd000-6474-11eb-9681-e54e3907693c.jpg)
 
 ## CONCEPT-3
 ![concept-3](https://user-images.githubusercontent.com/76861962/106405292-b667f580-645b-11eb-8ec3-19ba7107b776.jpeg)
