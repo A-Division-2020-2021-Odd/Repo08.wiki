@@ -9,11 +9,10 @@
 
 ## FUNCTIONAL TREE:
 ![function tree](https://user-images.githubusercontent.com/76861962/106405243-93d5dc80-645b-11eb-8593-47c43ee38450.jpeg)
-
 ## FUNCTIONAL CLUSTERING:
 ![function clustering](https://user-images.githubusercontent.com/76861962/106405259-9f290800-645b-11eb-86bb-a7b5f1e59ba1.jpeg)
 
-# 5.MORPH CHART
+# 5.MORPH CHART:
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
 |Mechanism for motion of Bot|Wheels ![Wheels](https://image.made-in-china.com/202f0j00ViPGILHqHDow/Education-Robot-Kits-Car-Toy-Use-Wheel-for-Small-Plastic-DC-Gear-Motor-Smart-Car-Motor-Robot-Wheel.jpg)|Tetrix wheels ![Tetrix wheels](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHSLkgnLria6bNH78tZuxAY7SQQpc4vaQDkl5NOV0sAu1KWYVTseAYsdoug1yp7__Gbw3PbDn&usqp=CAc)|Track system ![Track system](https://camso.co/content/images/thumbnails/_1200x630_crop_center-center_82_none/Camso_TTS_Trailed-Track-System-Small-Series-thumbnail.JPG?mtime=1510341419)|wheels ![Wheels](https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/screen-shot-2020-03-09-at-3-56-43-pm-1583783853.png?crop=1xw:0.8004261363636364xh;center,top&resize=480:*)|
@@ -21,3 +20,12 @@
 |Indication for low water level|Speaker ![](https://p.globalsources.com/IMAGES/PDT/BIG/972/B1180142972.jpg)|Bell ![](https://www.teachertoolkit.co.uk/wp-content/uploads/2019/01/shutterstock_100363778-2.jpg)|Buzzer ![](https://www.pcboard.ca/image/cache/catalog/products/buzzers/piezo-buzzer/piezo-buzzer-01-500x500.jpg)|Led light ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjH_QKMt7BJEFfr9O6Zkn0nag5VhGzr2CnDj35ok4bjDmZV9mXDL6HSNfM06QGG7qnG4R-WAe8&usqp=CAc)|
 |Grass cutting|Rotary mowers ![](https://3poubmrx1n-flywheel.netdna-ssl.com/wp-content/uploads/2019/01/shutterstock_1066313327-e1546619433881-733x1024.jpg)|Hedge shears ![](https://mobileimages.lowes.com/product/converted/046561/046561091750.jpg)|Cylinder lawn mower ![](https://eandt.theiet.org/media/6101/lawn-1812944.jpg?anchor=center&mode=crop&width=640&height=480&rnd=131693129860000000)|
 |Stem pruning|Robotic arm ![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/2c4000bd30abd1d5cc2cf179f11e90cb/large.jpg)|Plier system ![](https://images-na.ssl-images-amazon.com/images/I/5105XSKoghL._SY355_.jpg)|Pruning saws ![](https://base.imgix.net/files/base/ebm/tdworld/image/2020/09/Screen_Shot_2020_09_21_at_3.39.11_PM.5f690ea0ac7d2.png?auto=format&fit=crop&h=432&w=768)|Saw blade ![](https://cdn1.vectorstock.com/i/1000x1000/92/90/circular-saw-blade-vector-189290.jpg)
+
+# PICTURES OF FOUR CONCEPTS:
+## CONCEPT-1
+![concept-1](https://user-images.githubusercontent.com/76861962/106405267-a6e8ac80-645b-11eb-8a22-8a4afa3c8ded.jpeg)
+## CONCEPT-2
+![concept-2](https://user-images.githubusercontent.com/76861962/106405277-ac45f700-645b-11eb-81eb-d5b22f5a70b9.jpeg)
+## C0NCEPT-3
+![concept-3](https://user-images.githubusercontent.com/76861962/106405292-b667f580-645b-11eb-8ec3-19ba7107b776.jpeg)
+## CONCEPT-4
