@@ -23,14 +23,14 @@
 
 # 4.PICTURES OF FOUR CONCEPTS:
 ## CONCEPT-1
-![concept-1](https://user-images.githubusercontent.com/76861962/106405267-a6e8ac80-645b-11eb-8a22-8a4afa3c8ded.jpeg)
+![3](https://user-images.githubusercontent.com/76861962/106415620-8b8a9b00-6475-11eb-889f-ad26fe838954.jpeg)
 ## CONCEPT-2
 ![concept 2](https://user-images.githubusercontent.com/76789793/106415209-8b3dd000-6474-11eb-9681-e54e3907693c.jpg)
-
 ## CONCEPT-3
-![concept-3](https://user-images.githubusercontent.com/76861962/106405292-b667f580-645b-11eb-8ec3-19ba7107b776.jpeg)
+![4](https://user-images.githubusercontent.com/76861962/106415606-862d5080-6475-11eb-932e-9df01f18a8f2.jpeg)
 ## CONCEPT-4
-![concept-4](https://user-images.githubusercontent.com/76861962/106414413-8b3cd080-6472-11eb-916d-c75b2f2d5f4a.jpeg)
+![6](https://user-images.githubusercontent.com/76861962/106415659-a9580000-6475-11eb-9896-f70c6b838e37.jpeg)
+
 # 5.Subsystem list
 1.Water sprinkling system 
 2.Stem pruning system 
