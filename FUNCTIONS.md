@@ -10,7 +10,7 @@
 ## FUNCTIONAL TREE:
 ![function tree](https://user-images.githubusercontent.com/76861962/106405243-93d5dc80-645b-11eb-8593-47c43ee38450.jpeg)
 ## FUNCTIONAL CLUSTERING:
-![function clustering](https://user-images.githubusercontent.com/76861962/106405259-9f290800-645b-11eb-86bb-a7b5f1e59ba1.jpeg)
+![clustering](https://user-images.githubusercontent.com/76861962/106414424-9132b180-6472-11eb-89f0-55c1f9d5e817.jpeg)
 
 # 3.MORPH CHART:
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
@@ -29,6 +29,7 @@
 ## CONCEPT-3
 ![concept-3](https://user-images.githubusercontent.com/76861962/106405292-b667f580-645b-11eb-8ec3-19ba7107b776.jpeg)
 ## CONCEPT-4
+![concept-4](https://user-images.githubusercontent.com/76861962/106414413-8b3cd080-6472-11eb-916d-c75b2f2d5f4a.jpeg)
 # 5.Subsystem list
 1.Water sprinkling system 
 2.Stem pruning system 
