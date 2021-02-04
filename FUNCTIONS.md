@@ -10,7 +10,8 @@
 ## FUNCTIONAL TREE:
 ![function tree](https://user-images.githubusercontent.com/76861962/106405243-93d5dc80-645b-11eb-8593-47c43ee38450.jpeg)
 ## FUNCTIONAL CLUSTERING:
-![clustering](https://user-images.githubusercontent.com/76861962/106414424-9132b180-6472-11eb-89f0-55c1f9d5e817.jpeg)
+![IMG-20210204-WA0003](https://user-images.githubusercontent.com/76789793/106863375-72405380-66ee-11eb-8f30-d43681013ca5.jpg)
+
 
 # 3.MORPH CHART:
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
