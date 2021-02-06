@@ -1,3 +1,5 @@
+
+***
 # Gardening Bot
 
 ## Need statement
@@ -72,6 +74,15 @@ power on off switch 20amp
 
 
 ![](https://hackster.imgix.net/uploads/attachments/1104218/_gnDOgl1wvn.blob?auto=compress%2Cformat&w=400&h=300&fit=min)
+
+
+### 5.Farm Bot (a CNC farming machine)
+
+The FarmBot is able to plant over 30 different crops including potatoes, peas, squash, artichokes and chard in an area of 1.5 feet and 1.5 feet with a maximum plant height of 0.5feet.It can cultivate a variety of crops within same area at the same time and is able to operate indoors, outdoors and covered areas.It is estimated that the FarmBot produces 25% fewer carbon dioxide emissions than standard food production. 
+The Farmbot can perform almost all processes including mechanical weed control and watering. It requires electricity and water supply which can be provided using off grid solutions including a water barrel to collect rain and a solar panel and battery to provide electricity. The FarmBot is able to gather data to take into account factors such as age of the plant and local weather conditions from both local sensors.
+
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/FarmBot_Genesis_indoors.jpg/360px-FarmBot_Genesis_indoors.jpg)
 
 
 
