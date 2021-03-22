@@ -35,6 +35,9 @@
 ![WhatsApp Image 2021-02-04 at 1 16 53 PM](https://user-images.githubusercontent.com/76861962/106861146-63a46d00-66eb-11eb-8805-a12477b5e565.jpeg))
 # 5.Subsystem list
 1.Water sprinkling system 
+
 2.Stem pruning system 
+
 3.Grass cutting system
+
 4.Motion of bot
