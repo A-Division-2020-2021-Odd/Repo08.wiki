@@ -37,3 +37,4 @@
 1.Water sprinkling system 
 2.Stem pruning system 
 3.Grass cutting system
+4.Motion of bot
