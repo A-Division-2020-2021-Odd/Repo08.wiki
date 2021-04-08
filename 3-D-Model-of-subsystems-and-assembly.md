@@ -16,3 +16,7 @@
 ## Final assembly:
 ![Screenshot 2021-03-22 095259](https://user-images.githubusercontent.com/76861962/111945835-61ae3600-8b00-11eb-9dcf-091f3a26a736.png)
 ([LAWN BOT.zip](https://github.com/A-Division-2020-2021-Odd/Repo08/files/6279396/LAWN.BOT.zip))
+
+## Flow chart
+### Sub system : water sprinkling
+![](blob:https://web.whatsapp.com/6d6d445b-f62e-4466-b8f7-6e2e5fd3e0c2)
