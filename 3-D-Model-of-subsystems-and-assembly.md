@@ -1,5 +1,7 @@
 ## Subsystem-1:
 ### Water sprinkling system:
+![Screenshot 2021-04-09 004858](https://user-images.githubusercontent.com/76861962/114084381-beb23600-98cd-11eb-926e-50b6b3470a28.png)
+
 
 ## Subsystem-2:
 ### Stem pruning:
