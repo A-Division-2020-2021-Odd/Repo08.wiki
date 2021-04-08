@@ -19,4 +19,5 @@
 
 ## Flow chart
 ### Sub system : water sprinkling
-![](blob:https://web.whatsapp.com/6d6d445b-f62e-4466-b8f7-6e2e5fd3e0c2)
+
+
