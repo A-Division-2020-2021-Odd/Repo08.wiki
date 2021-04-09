@@ -21,7 +21,7 @@
 ***
 
 ## Flow chart
-## Subsystem-2:
+## Subsystem-1:
 ### Stem pruning:
 ![0 (3)](https://user-images.githubusercontent.com/76861962/114082646-9d504a80-98cb-11eb-9546-b5356dcea540.jpeg)
 ## Subsystem-2:
